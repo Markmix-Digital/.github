@@ -1,49 +1,38 @@
-# Markmix Studios
+<p align="center">
+  <img src="markmix-logo.png" width="96" height="96" alt="Markmix Digital logo" />
+</p>
 
-![Markmix Studios Logo](https://cdn.jsdelivr.net/gh/bismarkagyapong/files@refs/heads/main/msl.1.webp)  
-*Empowering Your Digital Presence*
+<h1 align="center">Markmix Digital</h1>
 
-## About Us
+<p align="center"><strong>Websites, apps and digital growth.</strong><br />An online digital agency founded in Ghana in 2023, working with clients anywhere.</p>
 
-**Markmix Studios Limited**, founded and led by visionary entrepreneur **Bismark Agyapong**, is a premier technology and digital solutions company dedicated to empowering individuals and businesses with innovative, tailor-made services.
+<p align="center">
+  <a href="https://markmix-digital.vercel.app">Website</a> ·
+  <a href="https://markmix-digital.vercel.app/services">Services</a> ·
+  <a href="https://markmix-digital.vercel.app/tools">Free tools</a> ·
+  <a href="https://markmix-digital.vercel.app/contact">Get a quote</a>
+</p>
 
-At Markmix Studios, we combine passion, expertise, and innovation to help our clients thrive in the digital age. Whether you're building a website, launching an online radio, or expanding your social media reach, we deliver solutions that drive results and elevate your brand.
+---
 
-## Our Services
+### What we do
 
-We offer a comprehensive suite of services to help you establish and enhance your digital presence:
+- **Websites:** business sites, portfolios and landing pages that load fast, work on every phone and come with a simple dashboard to edit them yourself.
+- **Web apps & tools:** booking systems, dashboards, internal tools and customer portals, with logins, payments and integrations.
+- **Branding & design:** logos, brand colours, flyers, business cards and print designs.
+- **Tech consulting & IT:** domains and business email, security check-ups, device and network setup, and training.
 
-### Website Development
+### Free and open source
 
-We create responsive, user-friendly websites that reflect your brand's identity and meet your specific needs, helping you establish a strong online presence.
+| Project | What it is |
+| --- | --- |
+| **[Markmix PDF Suite](https://markmixpdf.vercel.app)** · [code](https://github.com/Markmix-Digital/markmix-pdf-suite) | 35 free PDF, image and document tools: merge, compress, convert, sign, scan and more. Runs on your device, on the web and as apps for Windows, macOS, Linux, Android and iOS. AGPL-3.0 |
+| **[MXPass](https://mxpass.vercel.app)** · [code](https://github.com/onebismark/mxpass) | A private, offline password manager that works with KeePass files, for the web, Windows and Android. MIT |
+| **[Free browser tools](https://markmix-digital.vercel.app/tools)** | QR code generator, file converter, ZIP creator and extractor, age calculator. Nothing is uploaded |
+| **[Our website](https://markmix-digital.vercel.app)** · [code](https://github.com/Markmix-Digital/website) | The Markmix Digital site and its admin dashboard |
 
-### Online Radio Solutions
+### Contact
 
-From setup to streaming, we offer comprehensive online radio services, enabling you to reach and engage your audience seamlessly.
-
-### Social Media Management
-
-We manage social media accounts for individuals and businesses, crafting strategies to enhance your online visibility, grow your audience, and drive meaningful engagement.
-
-### Tech Insights & Content
-
-Our website provides the latest tech news, updates, and insights, ensuring our audience stays informed and inspired in the ever-evolving digital landscape.
-
-## Visit Us
-
-- **Website**: [Markmix Studios](https://www.markmixstudios.com)
-- **Online Radio Station**: [Markmix Radio](https://radio.markmixstudios.com)
-
-## Contact Us
-
-Feel free to reach out to us for inquiries or collaborations:
-
-- **Email**: [info@markmixstudios.com](mailto:info@markmixstudios.com)
-- **WhatsApp**: [Click here](https://wa.me/233552628597)
-- **Facebook**: [Markmix Studios](https://www.facebook.com/onebismark)
-- **Instagram**: [@markmix.studios](https://www.instagram.com/markmix.studios)
-- **YouTube**: [Markmix Studios](https://www.youtube.com/channel/UC4vWf9ZYN-U2hC0cs0pHAqA)
-
-## Stay Connected
-
-Stay updated with our latest projects, tech insights, and digital solutions by following us on our social media platforms.
+- Quote requests and questions: [markmix-digital.vercel.app/contact](https://markmix-digital.vercel.app/contact)
+- Instagram: [@markmixhq](https://instagram.com/markmixhq)
+- Founder: [Lord Bismark](https://lordbismark.me)
